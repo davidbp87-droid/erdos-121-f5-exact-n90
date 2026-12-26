@@ -1,0 +1,23 @@
+N=69 F=46 (OEIS A373178 a(69)=46) infeas47 t=7.3
+N=70 F=46 decision>=47 INFEASIBLE forbidden=51633 t=9.6
+N=71 F=47 decision>=47 SAT forbidden=51633 t=3.3
+N=72 F=47 decision>=48 INFEASIBLE forbidden=58155 t=11.7
+N=73 F=48 decision>=48 SAT forbidden=58155 t=3.6
+N=74 F=49 decision>=49 SAT forbidden=58972 t=3.9
+N=75 F=49 decision>=50 INFEASIBLE forbidden=66331 t=12.3
+N=76 F=50 decision>=50 SAT forbidden=68893 t=4.7
+N=77 F=50 decision>=51 INFEASIBLE forbidden=72376 t=17.3
+N=78 F=51 decision>=51 SAT forbidden=76580 t=5.6
+N=79 F=52 decision>=52 SAT forbidden=76580 t=5.6
+N=80 F=53 decision>=53 SAT forbidden=84533 t=6.2
+N=81 F=53 decision>=54 INFEASIBLE forbidden=94490 t=27.5
+N=82 F=54 decision>=54 SAT forbidden=95579 t=7.0
+N=83 F=55 decision>=55 SAT forbidden=95579 t=6.8
+N=84 F=56 decision>=56 SAT forbidden=104125 t=7.9
+N=85 F=56 decision>=57 INFEASIBLE forbidden=107687 t=26.9
+N=86 F=57 decision>=57 SAT forbidden=108832 t=7.9
+N=87 F=58 decision>=58 SAT forbidden=111073 t=8.3
+N=88 F=59 decision>=59 SAT forbidden=118179 t=8.4
+N=89 F=60 decision>=60 SAT forbidden=118179 t=8.4
+N=90 F=61 decision>=61 SAT forbidden=129626 t=9.7
+DONE [46, 46, 47, 47, 48, 49, 49, 50, 50, 51, 52, 53, 53, 54, 55, 56, 56, 57, 58, 59, 60, 61]

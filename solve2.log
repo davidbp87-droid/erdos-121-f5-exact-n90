@@ -1,0 +1,6 @@
+N=69 F=46 deletions<=22 status=CpSolverStatus.INFEASIBLE t=6.8
+N=75 F=49 deletions<=25 status=CpSolverStatus.INFEASIBLE t=12.2
+N=80 F=53 deletions<=26 status=CpSolverStatus.INFEASIBLE t=15.4
+N=85 F=56 deletions<=28 status=CpSolverStatus.INFEASIBLE t=26.5
+N=90 F=61 deletions<=28 status=CpSolverStatus.INFEASIBLE t=26.8
+DONE anchors agree
