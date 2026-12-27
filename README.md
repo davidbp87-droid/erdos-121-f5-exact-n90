@@ -74,3 +74,10 @@ F_5(69), F_5(75), F_5(80), F_5(85), F_5(90).
 - results.json — F_5(N) and a witness set for each N = 69..90
 - SUBMISSION.md — signed submission statement
 - SHA256SUMS — checksums
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission cewz7f: VERIFIED)
+
+Witnesses check and upper bounds were confirmed by the reviewer with a
+different solver. The reviewer notes these look like new terms for
+OEIS A373178, if submitted there; no OEIS submission is claimed here.
+Still finite/partial, no prize.
